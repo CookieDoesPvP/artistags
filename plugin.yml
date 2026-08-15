@@ -1,0 +1,6 @@
+name: ArtisTags
+author: fonts
+main: com.fonts.artistags.Main
+version: 1.0
+commands:
+  tags:
